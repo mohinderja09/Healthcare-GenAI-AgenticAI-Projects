@@ -1,0 +1,13 @@
+@"
+Healthcare Claims Knowledge Base
+
+837 is used for electronic healthcare claim submission.
+
+835 is used for healthcare claim payment and remittance advice.
+
+270 is used to request healthcare eligibility information.
+
+271 is used to respond to eligibility inquiries.
+
+Claims may be denied because of missing information,
+invalid coding, or eligibility issues.
