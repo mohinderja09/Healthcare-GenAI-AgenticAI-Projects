@@ -1,0 +1,7 @@
+ollama
+chromadb
+langgraph
+pydantic
+streamlit
+pandas
+requests
